@@ -1,5 +1,5 @@
 import React, { useContext } from 'react';
-import { GlobalContext } from '../context/GlobalState';
+import { GlobalContext } from '../context/GlobalState.jsx';
 
 export const Balance = () => {
 	const { transactions } = useContext(GlobalContext);
@@ -10,8 +10,8 @@ export const Balance = () => {
 
 	return (
 		<>
-			<h4>Your Balance</h4>
-			<h1>${total}</h1>
+			<h2 className="balance-label">Your Balance</h2>
+			<p className="balance">${total}</p>
 		</>
 	);
 };
