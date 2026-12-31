@@ -5,6 +5,7 @@ A small React app for tracking income and expenses during the current session.
 ## Development
 
 Use Node.js 24 LTS (Node 22.12+ is also supported).
+The included `.nvmrc` selects Node 24 for local development and Netlify builds.
 
 ```sh
 npm ci
