@@ -32,7 +32,12 @@ After merging these workflows into `master`:
 2. In **Settings → Branches**, protect `master` and require the
    `build-and-test` status check before merging. Select the check produced by
    GitHub Actions. This requirement applies to all pull requests.
-3. If an existing Dependabot PR was opened before the workflows were merged,
+3. Under **Settings → Actions → Policies**, allow the
+   `pull_request_target` event for `.github/workflows/dependabot-auto-merge.yml`.
+   Scope the policy to that workflow and allow only Dependabot and the
+   repository owner to trigger it. GitHub blocks this event by default for
+   public repositories.
+4. If an existing Dependabot PR was opened before the workflows were merged,
    ask Dependabot to rebase it by commenting `@dependabot rebase`, so CI and
    the auto-merge workflow run on the updated PR.
 
