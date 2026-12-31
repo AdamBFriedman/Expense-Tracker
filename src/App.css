@@ -1,7 +1,12 @@
 @import url('https://fonts.googleapis.com/css?family=Lato&display=swap');
 
 :root {
-  --box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+  --background: #f8fafc;
+  --surface: #e2e8f0;
+  --navy: #1e2a41;
+  --blue: #3b82f6;
+  --ink: #0a0f1e;
+  --box-shadow: 0 1px 3px rgba(10, 15, 30, 0.12), 0 1px 2px rgba(10, 15, 30, 0.24);
 }
 
 * {
@@ -9,7 +14,8 @@
 }
 
 body {
-  background-color: #f7f7f7;
+  background-color: var(--background);
+  color: var(--ink);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -22,9 +28,9 @@ body {
 .container {
   margin: 30px auto;
   width: min(350px, calc(100vw - 32px));
-  background: #963b32;
-  color: #fff;
-  box-shadow: 10px 10px 5px grey;
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 10px 10px 5px rgba(10, 15, 30, 0.24);
   padding: 2em;
 }
 
@@ -34,20 +40,26 @@ h1 {
 }
 
 .balance-label {
+  background: var(--navy);
+  color: var(--background);
   font-size: 1em;
   margin: 0;
+  padding: 20px 20px 0;
   text-transform: uppercase;
 }
 
 .balance {
+  background: var(--navy);
+  color: var(--background);
   font-size: 2em;
   font-weight: bold;
   letter-spacing: 1px;
   margin: 0;
+  padding: 0 20px 20px;
 }
 
 .section-title {
-  border-bottom: 1px solid #bbb;
+  border-bottom: 1px solid var(--navy);
   font-size: 1.17em;
   padding-bottom: 10px;
   margin: 40px 0 10px;
@@ -60,8 +72,8 @@ h1 {
 }
 
 .inc-exp-container {
-  background-color: #fff;
-  color: #333;
+  background-color: var(--navy);
+  color: var(--background);
   box-shadow: var(--box-shadow);
   padding: 20px;
   display: flex;
@@ -75,21 +87,13 @@ h1 {
 }
 
 .inc-exp-container > div:first-of-type {
-  border-right: 1px solid #dedede;
+  border-right: 1px solid var(--surface);
 }
 
 .money {
   font-size: 20px;
   letter-spacing: 1px;
   margin: 5px 0;
-}
-
-.money.plus {
-  color: #18743e;
-}
-
-.money.minus {
-  color: #c0392b;
 }
 
 label {
@@ -99,8 +103,10 @@ label {
 
 input[type='text'],
 input[type='number'] {
-  border: 1px solid #dedede;
+  background-color: var(--background);
+  border: 1px solid var(--navy);
   border-radius: 2px;
+  color: var(--ink);
   display: block;
   font-size: 16px;
   padding: 10px;
@@ -110,14 +116,14 @@ input[type='number'] {
 .title {
   display: flex;
   justify-content: center;
-  color: #963b32;
+  color: var(--navy);
 }
 
 .btn {
   cursor: pointer;
-  background-color: #5942ad;
+  background-color: var(--ink);
   box-shadow: var(--box-shadow);
-  color: #fff;
+  color: var(--background);
   border: 0;
   display: block;
   font-size: 16px;
@@ -128,7 +134,7 @@ input[type='number'] {
 
 button:focus-visible,
 input:focus-visible {
-  outline: 3px solid #222;
+  outline: 3px solid var(--navy);
   outline-offset: 3px;
 }
 
@@ -139,9 +145,9 @@ input:focus-visible {
 }
 
 .list li {
-  background-color: #fff;
+  background-color: var(--background);
   box-shadow: var(--box-shadow);
-  color: #333;
+  color: var(--ink);
   display: flex;
   justify-content: space-between;
   position: relative;
@@ -150,18 +156,18 @@ input:focus-visible {
 }
 
 .list li.plus {
-  border-right: 5px solid #2ecc71;
+  border-right: 5px solid var(--blue);
 }
 
 .list li.minus {
-  border-right: 5px solid #c0392b;
+  border-right: 5px solid var(--ink);
 }
 
 .delete-btn {
   cursor: pointer;
-  background-color: #a52e22;
+  background-color: var(--ink);
   border: 0;
-  color: #fff;
+  color: var(--background);
   font-size: 20px;
   line-height: 20px;
   padding: 2px 5px;
